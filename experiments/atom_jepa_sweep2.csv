@@ -1,0 +1,17 @@
+id,task,freeze_encoder,encoder_lr,readout_lr,dropout,hidden_dim,layers,batch_size,weight_decay,epochs
+aje2_reg_readoutlr0005,regression,false,0.000003,0.0005,0.1,512,3,8,0.0001,20
+aje2_reg_readoutlr0015,regression,false,0.000003,0.0015,0.1,512,3,8,0.0001,20
+aje2_reg_drop0,regression,false,0.000003,0.001,0.0,512,3,8,0.0001,20
+aje2_reg_drop02,regression,false,0.000003,0.001,0.2,512,3,8,0.0001,20
+aje2_reg_hidden256,regression,false,0.000003,0.001,0.1,256,3,8,0.0001,20
+aje2_reg_hidden768,regression,false,0.000003,0.001,0.1,768,3,8,0.0001,20
+aje2_reg_layers2,regression,false,0.000003,0.001,0.1,512,2,8,0.0001,20
+aje2_reg_decay001,regression,false,0.000003,0.001,0.1,512,3,8,0.001,20
+aje2_cls_readoutlr0005,classification,false,0.000003,0.0005,0.1,512,3,8,0.0001,20
+aje2_cls_readoutlr0015,classification,false,0.000003,0.0015,0.1,512,3,8,0.0001,20
+aje2_cls_drop0,classification,false,0.000003,0.001,0.0,512,3,8,0.0001,20
+aje2_cls_drop02,classification,false,0.000003,0.001,0.2,512,3,8,0.0001,20
+aje2_cls_hidden256,classification,false,0.000003,0.001,0.1,256,3,8,0.0001,20
+aje2_cls_hidden768,classification,false,0.000003,0.001,0.1,768,3,8,0.0001,20
+aje2_cls_layers2,classification,false,0.000003,0.001,0.1,512,2,8,0.0001,20
+aje2_cls_decay001,classification,false,0.000003,0.001,0.1,512,3,8,0.001,20
