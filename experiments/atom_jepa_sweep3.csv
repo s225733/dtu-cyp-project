@@ -1,0 +1,17 @@
+id,task,freeze_encoder,encoder_lr,readout_lr,dropout,hidden_dim,layers,batch_size,weight_decay,epochs,seed
+aje3_reg_enc2e6,regression,false,0.000002,0.001,0.1,512,3,8,0.0001,20,42
+aje3_reg_enc5e6,regression,false,0.000005,0.001,0.1,512,3,8,0.0001,20,42
+aje3_reg_readout00075,regression,false,0.000003,0.00075,0.1,512,3,8,0.0001,20,42
+aje3_reg_readout00125,regression,false,0.000003,0.00125,0.1,512,3,8,0.0001,20,42
+aje3_reg_drop005,regression,false,0.000003,0.001,0.05,512,3,8,0.0001,20,42
+aje3_reg_drop015,regression,false,0.000003,0.001,0.15,512,3,8,0.0001,20,42
+aje3_reg_seed21,regression,false,0.000003,0.001,0.1,512,3,8,0.0001,20,21
+aje3_reg_seed73,regression,false,0.000003,0.001,0.1,512,3,8,0.0001,20,73
+aje3_cls_readout00025,classification,false,0.000003,0.00025,0.1,512,3,8,0.0001,20,42
+aje3_cls_readout00035,classification,false,0.000003,0.00035,0.1,512,3,8,0.0001,20,42
+aje3_cls_readout00075,classification,false,0.000003,0.00075,0.1,512,3,8,0.0001,20,42
+aje3_cls_enc2e6,classification,false,0.000002,0.0005,0.1,512,3,8,0.0001,20,42
+aje3_cls_drop005,classification,false,0.000003,0.0005,0.05,512,3,8,0.0001,20,42
+aje3_cls_drop015,classification,false,0.000003,0.0005,0.15,512,3,8,0.0001,20,42
+aje3_cls_seed21,classification,false,0.000003,0.0005,0.1,512,3,8,0.0001,20,21
+aje3_cls_seed73,classification,false,0.000003,0.0005,0.1,512,3,8,0.0001,20,73
